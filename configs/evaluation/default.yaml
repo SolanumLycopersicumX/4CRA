@@ -1,0 +1,9 @@
+evaluation:
+  metrics:
+    - task_success_rate
+    - missed_critical_info_rate
+    - average_tool_calls
+    - average_clarifications
+    - user_satisfaction_reward
+  seeds: [1, 2, 3]
+

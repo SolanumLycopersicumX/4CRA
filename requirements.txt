@@ -1,0 +1,6 @@
+numpy
+pydantic
+PyYAML
+requests
+tqdm
+

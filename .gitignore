@@ -1,0 +1,25 @@
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+# Local data and heavy outputs
+data/raw/
+data/cache/
+experiments/*/checkpoints/
+experiments/*/traces/
+assets/videos/
+
+# Local paper artifacts
+docs/references/papers/*.pdf
+docs/paper_notes/extracted_text/*.txt
+
+# Secrets
+.env
+*.secret
+

@@ -1,0 +1,7 @@
+policy:
+  name: contextual_bandit
+  exploration: epsilon_greedy
+  epsilon: 0.15
+  learning_rate: 0.05
+  discount_factor: 0.95
+

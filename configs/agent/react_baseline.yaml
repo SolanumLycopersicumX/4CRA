@@ -1,0 +1,13 @@
+agent:
+  name: react_baseline
+  max_steps: 8
+  allowed_actions:
+    - call_weather
+    - call_traffic
+    - call_calendar
+    - call_holiday
+    - call_local_event
+    - call_route
+    - ask_clarification
+    - final_answer
+

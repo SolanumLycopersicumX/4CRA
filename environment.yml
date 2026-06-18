@@ -1,0 +1,15 @@
+name: 4cra
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pyyaml
+  - pydantic
+  - requests
+  - tqdm
+  - pytest
+  - pip:
+      - -e .
+

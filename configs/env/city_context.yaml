@@ -1,0 +1,17 @@
+city: Shanghai
+default_datetime: "2026-06-18T08:30:00+08:00"
+tools:
+  weather: mock
+  traffic: mock
+  calendar: mock
+  holiday: mock
+  local_event: mock
+  route: mock
+reward:
+  task_success: 2.0
+  recommendation_accepted: 1.0
+  critical_info_included: 0.5
+  missed_critical_info: -1.0
+  unnecessary_tool_call: -0.1
+  excessive_clarification: -0.3
+
