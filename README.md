@@ -1,5 +1,7 @@
 # 4CRA: CityRL-Agent
 
+CityRL-Agent：面向城市生活场景的 LLM 工具调用策略强化学习
+
 CityRL-Agent is a research and portfolio project for:
 
 **Reinforcement Learning for Tool-Use Policies in Context-Aware LLM Agents**
@@ -53,4 +55,3 @@ python3 scripts/validate_project.py
 python3 -m pytest
 python3 -m compileall scripts src tests
 ```
-
